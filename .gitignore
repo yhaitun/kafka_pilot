@@ -1,0 +1,49 @@
+# macOS / editor
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Environment and local config
+.env
+.env.*
+!.env.example
+*.local
+
+# Node / Vite
+node_modules/
+ui/node_modules/
+ui/dist/
+dist/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Rust / Tauri
+src-tauri/target/
+target/
+src-tauri/.cargo/config.toml
+
+# Tauri generated bundles and temporary files
+src-tauri/target/
+*.dmg
+*.app
+*.msi
+*.AppImage
+
+# Logs and caches
+*.log
+.cache/
+.parcel-cache/
+.svelte-kit/
+coverage/
+
+# Local database / runtime state
+*.sqlite
+*.sqlite3
+*.db

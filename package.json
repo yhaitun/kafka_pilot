@@ -1,0 +1,20 @@
+{
+  "name": "kafka-desktop",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "ui"
+  ],
+  "scripts": {
+    "dev:web": "npm --prefix ui run dev",
+    "build:web": "npm --prefix ui run build",
+    "tauri": "tauri",
+    "dev": "tauri dev --config src-tauri/tauri.conf.json",
+    "dev:pack": "tauri dev --config src-tauri/tauri.pack.conf.json --no-dev-server",
+    "build": "tauri build --config src-tauri/tauri.conf.json",
+    "build:app": "tauri build --config src-tauri/tauri.conf.json --bundles app"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0"
+  }
+}

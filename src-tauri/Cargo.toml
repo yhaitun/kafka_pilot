@@ -1,0 +1,21 @@
+[package]
+name = "kafka_desktop"
+version = "0.1.0"
+description = "Low-memory Kafka desktop client for macOS"
+authors = ["Codex"]
+edition = "2021"
+
+[lib]
+name = "kafka_desktop_lib"
+crate-type = ["rlib", "cdylib", "staticlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+keyring = { version = "3.6", features = ["apple-native"] }
+rdkafka = { version = "0.39", features = ["ssl"] }
+rusqlite = { version = "0.38", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2", features = [] }
